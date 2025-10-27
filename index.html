@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gertru Burgers</title>
+  <link rel="icon" type="image/png" href="img/Logo.jpg">
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #000;
+      color: #fff;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    /* 🌟 SECCIÓN 1: PORTADA */
+    .portada {
+      height: 100vh;
+      background: radial-gradient(circle, #ffcc00 0%, #000 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .portada img {
+      width: 300px;
+      animation: flotar 3s ease-in-out infinite;
+    }
+
+    @keyframes flotar {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .portada h1 {
+      font-size: 2.5em;
+      margin-top: 20px;
+      color: #000;
+      text-shadow: 2px 2px 10px #fff;
+    }
+
+    .portada p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      color: #111;
+    }
+
+    .boton {
+      margin-top: 30px;
+      background: #ffcc00;
+      color: #000;
+      padding: 15px 30px;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+
+    .boton:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    /* 🧾 SECCIONES DEL MENÚ */
+    section.menu {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background-color: #111;
+      padding: 40px 0;
+    }
+
+    .menu h2 {
+      margin-bottom: 20px;
+      color: #ffcc00;
+      font-size: 2em;
+    }
+
+    .menu img {
+      width: 90%;
+      max-width: 800px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(255, 204, 0, 0.6);
+    }
+
+    /* ⚫ PIE DE PÁGINA */
+    footer {
+      background: #000;
+      color: #ccc;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 🟡 PORTADA -->
+  <section class="portada">
+    <img src="img/Logo.jpg" alt="Logo Gertru Burger">
+    <h1>Bienvenidos a Gertru Burger</h1>
+    <p>¡La mejor experiencia en hamburguesas 🍔!</p>
+    <a href="#menu1" class="boton">Ver la Carta</a>
+  </section>
+
+  <!-- 🔴 MENÚ PARTE 1 -->
+  <section id="menu1" class="menu">
+    <h2>Nuestra Carta - Parte 1</h2>
+    <img src="img/carta1.jpg" alt="Carta Parte 1">
+  </section>
+
+  <!-- 🟢 MENÚ PARTE 2 -->
+  <section id="menu2" class="menu">
+    <h2>Nuestra Carta - Parte 2</h2>
+    <img src="img/carta2.jpg" alt="Carta Parte 2">
+  </section>
+
+  <!-- ⚫ PIE DE PÁGINA -->
+  <footer>
+    <p>© 2025 Gertru Burger - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
